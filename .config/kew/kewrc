@@ -2,9 +2,9 @@
 [miscellaneous]
 
 #path=/mnt/trypezz-nas/files/media/music
-path=/mnt/trypezz-nas/files/media/Audiobooks
+path=/mnt/trypezz-nas/files/media/music
 allowNotifications=0
-discordRPCEnabled=1
+discordRPCEnabled=0
 hideLogo=0
 hideHelp=0
 hideSideCover=0

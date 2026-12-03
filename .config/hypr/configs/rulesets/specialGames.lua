@@ -1,3 +1,12 @@
+-- Just in case of something weird happens
+hl.window_rule({
+	match = {
+		class = "steam_app_%d+",
+		title = "^$",
+	},
+	tag = "-game",
+})
+
 -- Prism Launcher
 hl.window_rule({
 	name = "prism",
