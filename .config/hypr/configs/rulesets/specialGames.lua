@@ -7,6 +7,15 @@ hl.window_rule({
 	tag = "-game",
 })
 
+hl.window_rule({
+	match = {
+		title = "Forza Horizon 6",
+	},
+	workspace = "1",
+	float = false,
+	fullscreen = true,
+})
+
 -- Prism Launcher
 hl.window_rule({
 	name = "prism",
